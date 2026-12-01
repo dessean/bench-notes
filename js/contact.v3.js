@@ -25,8 +25,6 @@
         return /\p{L}/u.test(value) ? "" : "Enter a name with at least one letter.";
       case "support-email":
         return value && !field.validity.typeMismatch ? "" : "Enter an email address such as name@example.com.";
-      case "support-address":
-        return value.length >= 4 && /[\p{L}\p{N}]/u.test(value) ? "" : "Enter a street or postal address of at least four characters.";
       case "support-phone": {
         const digitCount = value.replace(/\D/g, "").length;
         const valid = /^\+?[\d\s().-]+$/.test(value) && digitCount >= 7 && digitCount <= 15;
@@ -96,9 +94,9 @@
       return;
     }
 
-    const [name, email, address, phone, question] = fields.map((field) => field.value.trim());
+    const [name, email, country, phone, question] = fields.map((field) => field.value.trim());
     const lines = ["Windows PC support request", "", "Name: " + name, "Email: " + email,
-      "Address: " + address, "Phone: " + phone, "", "Problem and steps tried", question];
+      "Country: " + country, "Phone: " + phone, "", "Problem and steps tried", question];
     const file = new Blob([lines.join("\r\n") + "\r\n"], { type: "text/plain;charset=utf-8" });
     const url = URL.createObjectURL(file);
     const link = document.createElement("a");
