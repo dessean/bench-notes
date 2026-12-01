@@ -1,45 +1,45 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ask for help | Bench Notes</title>
-<meta name="description" content="Describe the problem and prepare a support request you can share."><link rel="canonical" href="https://bench-notes-pc-field-guide.sandyhorn5.chatgpt.site/contact.html"><meta name="theme-color" content="#f9f9f5"><link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<meta name="description" content="Describe the problem and send a support request."><link rel="canonical" href="https://bench-notes-pc-field-guide.sandyhorn5.chatgpt.site/contact.html"><meta name="theme-color" content="#f9f9f5"><link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Instrument+Serif:ital@1&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/bootstrap-grid-5.3.3.min.css"><link rel="stylesheet" href="css/site.v1.css"><script defer src="js/site.v1.js"></script></head>
 <body><a href="#main" class="skip">Skip to content</a><header><div class="wrap header-row"><a class="brand" href="index.html"><span class="brand-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 3v3m6-3v3m-6 12v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3"/><path d="M9 10h6v4H9z"/></svg></span>Bench Notes</a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainnav" hidden><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><nav id="mainnav" aria-label="Main navigation"><a href="index.html">Home</a><a href="diagnose.html">Diagnostics</a><a href="startup.html">Startup</a><a href="storage.html">Storage</a><a href="performance.html">Performance</a><a href="contact.html" aria-current="page">Contact</a></nav></div></header>
-<main id="main" class="wrap"><div class="crumb"><a href="index.html">Field guide</a><span>/</span>Contact</div><div class="article-head"><span class="icon-tile peach"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg></span><h1>Ask for help</h1><p>Describe the problem and prepare a support request you can share.</p></div><div class="reading row"><div class="article col-lg-8"><section class="contact-panel" aria-labelledby="support-heading">
-  <h2 id="support-heading">Prepare a support request</h2>
-  <p id="support-intro">Save your question as a text file to share with someone you trust. Your details stay in this browser until you download the file. You can use sample contact details for practice.</p>
-  <form id="support-form" class="support-form" aria-describedby="support-intro">
+<main id="main" class="wrap"><div class="crumb"><a href="index.html">Field guide</a><span>/</span>Contact</div><div class="article-head"><span class="icon-tile peach"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg></span><h1>Ask for help</h1><p>Describe the problem and send a support request.</p></div><div class="reading row"><div class="article col-lg-8"><section class="contact-panel" aria-labelledby="support-heading">
+  <h2 id="support-heading">Send a support request</h2>
+  <p id="support-intro">Your contact details and question are sent to Bench Notes through Formspree. Use sample details for a class demo.</p>
+  <form id="support-form" action="https://formspree.io/f/xvkajldg" method="post" class="support-form" aria-describedby="support-intro">
     <div class="form-grid">
       <div class="form-field">
         <label for="support-name">Name</label>
-        <input id="support-name" type="text" autocomplete="name" required maxlength="100" aria-describedby="support-name-error">
+        <input id="support-name" name="name" type="text" autocomplete="name" required maxlength="100" aria-describedby="support-name-error">
         <span class="field-error" id="support-name-error" hidden></span>
       </div>
       <div class="form-field">
         <label for="support-email">Email address</label>
-        <input id="support-email" type="email" autocomplete="email" required maxlength="254" aria-describedby="support-email-error">
+        <input id="support-email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="support-email-error">
         <span class="field-error" id="support-email-error" hidden></span>
       </div>
       <div class="form-field">
         <label for="support-address">Street or postal address</label>
-        <input id="support-address" type="text" autocomplete="street-address" required maxlength="250" aria-describedby="support-address-error">
+        <input id="support-address" name="address" type="text" autocomplete="street-address" required maxlength="250" aria-describedby="support-address-error">
         <span class="field-error" id="support-address-error" hidden></span>
       </div>
       <div class="form-field">
         <label for="support-phone">Phone number</label>
-        <input id="support-phone" type="tel" autocomplete="tel" required maxlength="32" aria-describedby="support-phone-error">
+        <input id="support-phone" name="phone" type="tel" autocomplete="tel" required maxlength="32" aria-describedby="support-phone-error">
         <span class="field-error" id="support-phone-error" hidden></span>
       </div>
       <div class="form-field form-field-wide">
         <label for="support-question">What’s happening on your PC?</label>
         <small id="question-hint">Describe the symptom, when it started and what you’ve already tried.</small>
-        <textarea id="support-question" rows="5" required maxlength="4000" aria-describedby="question-hint support-question-error"></textarea>
+        <textarea id="support-question" name="message" rows="5" required maxlength="4000" aria-describedby="question-hint support-question-error"></textarea>
         <span class="field-error" id="support-question-error" hidden></span>
       </div>
     </div>
-    <button type="submit" class="button form-submit" disabled>Download support request</button>
+    <button type="submit" class="button form-submit" disabled>Send message</button>
     <p id="support-status" class="form-status" role="status" aria-live="polite"></p>
-    <noscript><p>Enable JavaScript to check your details and download the text file.</p></noscript>
+    <noscript><p>Enable JavaScript to validate and submit the form.</p></noscript>
   </form>
 </section>
-<script src="js/contact.v1.js" defer></script></div><div class="col-lg-4"></div></div></main>
+<script src="js/contact.v2.js" defer></script></div><div class="col-lg-4"></div></div></main>
 <footer><div class="wrap footer-row"><a class="brand" href="index.html"><span class="brand-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 3v3m6-3v3m-6 12v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3"/><path d="M9 10h6v4H9z"/></svg></span>Bench Notes</a><span>A practical field guide for Windows 11.</span><a href="contact.html">Contact</a></div></footer></body></html>

@@ -6,7 +6,17 @@
 
   const fields = [...form.querySelectorAll("input, textarea")];
   const status = document.getElementById("support-status");
+  const submit = form.querySelector('button[type="submit"]');
+  const endpoint = form.getAttribute("action") || "";
+  const canSend = /^https:\/\/formspree\.io\/f\/[a-z0-9]+$/i.test(endpoint);
   const checkedFields = new Set();
+
+  if (canSend) {
+    document.getElementById("support-heading").textContent = "Send a support request";
+    document.getElementById("support-intro").textContent =
+      "Your contact details and question are sent to Bench Notes through Formspree. Use sample details for a class demo.";
+    submit.textContent = "Send message";
+  }
 
   function issue(field) {
     const value = field.value.trim();
@@ -49,12 +59,40 @@
     });
   }
 
-  form.addEventListener("submit", (event) => {
+  form.addEventListener("submit", async (event) => {
     event.preventDefault();
+    if (submit.disabled) return;
     const invalid = fields.filter((field) => !checkField(field));
     if (invalid.length) {
       status.textContent = "Check the highlighted fields before downloading.";
       invalid[0].focus();
+      return;
+    }
+
+    if (canSend) {
+      const data = new FormData(form);
+      for (const field of fields) data.set(field.name, field.value.trim());
+      submit.disabled = true;
+      status.textContent = "Sending your message…";
+      try {
+        const response = await fetch(endpoint, {
+          method: "POST",
+          headers: { Accept: "application/json" },
+          body: data,
+          signal: AbortSignal.timeout(15000)
+        });
+        if (!response.ok) throw new Error("Submission rejected");
+        for (const field of fields) {
+          if (field.value.trim() === data.get(field.name)) field.value = "";
+          field.removeAttribute("aria-invalid");
+        }
+        checkedFields.clear();
+        status.textContent = "Your message was sent.";
+      } catch {
+        status.textContent = "We couldn’t confirm delivery. Your message is still here so you can try again.";
+      } finally {
+        submit.disabled = false;
+      }
       return;
     }
 
@@ -74,5 +112,5 @@
   });
 
   form.noValidate = true;
-  form.querySelector('button[type="submit"]').disabled = false;
+  submit.disabled = false;
 })();
