@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bench-notes-pc-field-guide.sandyhorn5.chatgpt.site/sitemap.xml
