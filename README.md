@@ -17,9 +17,21 @@ The homepage includes original desktop artwork. The guide screenshots are in the
 
 ## Implementation
 
-The original layout uses semantic HTML, custom CSS, Bootstrap 5.3.3 Grid (MIT) for article columns, and vanilla JavaScript for the filter, mobile navigation and form. Google Fonts supplies DM Sans, Instrument Serif and IBM Plex Mono, with local fallbacks. Every symptom card works as a regular link. Accessibility features include keyboard focus styling, labeled controls, a skip link, form field errors, descriptive images and reduced-motion support. Every page has a unique title, description and canonical URL. The sitemap and robots.txt use the Netlify production URL.
+The original layout uses semantic HTML, custom CSS, Bootstrap 5.3.3 Grid (MIT) for article columns, and vanilla JavaScript for the filter, mobile navigation and form. Google Fonts supplies DM Sans, Instrument Serif and IBM Plex Mono, with local fallbacks. Every symptom card works as a regular link.
 
 The contact form validates a name, email, address, phone number and question, then sends the message through Formspree. Use sample details when demonstrating it.
+
+## Accessibility
+
+- Semantic elements such as `<header>`, `<nav>`, `<main>`, `<section>` and `<footer>` identify the page structure. The skip link takes keyboard users directly to the main content.
+- The symptom filters use `role="group"` with an accessible label. The guide count and contact form feedback use `role="status"` to announce updates. The active navigation link uses `aria-current="page"`.
+- The homepage illustration and the guide screenshots have descriptive `alt` text. Form controls have visible labels and associated error messages. Keyboard focus is visible, and the site respects reduced-motion preferences.
+
+## SEO
+
+- Netlify serves short, descriptive addresses such as `/diagnose`, `/storage` and `/contact`. Every page has a unique title, meta description and canonical URL on the Netlify domain.
+- Pages organize content with a main heading, section headings and ordered steps where appropriate. Site-wide navigation and links from symptoms to guides help readers and crawlers find related pages.
+- [robots.txt](https://bench-notes.netlify.app/robots.txt) permits crawling and points to the [XML sitemap](https://bench-notes.netlify.app/sitemap.xml), which lists all six canonical page URLs.
 
 ## Deployment and course evidence
 
