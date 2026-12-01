@@ -19,7 +19,7 @@ The homepage already includes original desktop artwork. Each of the six steps be
 
 The original layout uses semantic HTML, custom CSS, Bootstrap 5.3.3 Grid (MIT) for article columns, and vanilla JavaScript for the filter, mobile navigation and form. Google Fonts supplies DM Sans, Instrument Serif and IBM Plex Mono, with local fallbacks. Every symptom card works as a regular link. Accessibility features include keyboard focus styling, labeled controls, a skip link, form field errors, descriptive images and reduced-motion support. Every page has a unique title, description and canonical URL. The sitemap and robots.txt use the configured Sites origin.
 
-The contact form validates the required name, email, phone number and question, then sends the message through Formspree. The country field is optional. Use sample details when demonstrating it.
+The contact form validates a name, email, address, phone number and question, then sends the message through Formspree. Use sample details when demonstrating it.
 
 ## Deployment and course evidence
 
